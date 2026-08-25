@@ -1,3 +1,5 @@
+
+
 # Telegram Clone Channel
 
 Telegram user bot to clone messages from one channel to another.
@@ -12,10 +14,10 @@ clone messages from channels that do not allow forwarding.
 In the same directory you run the application from create a file called `.env` with the following content:
 
 ```
-API_ID: Your Telegram API ID
-API_HASH: Your Telegram API Hash
-MON_CHANNEL: The ID of the channel to monitor and forward messages from
-TARGET_CHANNEL: The ID of the channel to forward messages to
+API_ID=Your Telegram API ID
+API_HASH=Your Telegram API Hash
+MON_CHANNEL=The ID of the channel to monitor and forward messages from
+TARGET_CHANNEL=The ID of the channel to forward messages to
 ```
 
 ### Where to get each item
